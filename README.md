@@ -2,8 +2,7 @@
 
 A full-stack web application that lets job seekers rehearse interviews with a spoken, animated AI interviewer and get written feedback on every answer. It was built as a final-year project for the B.Sc. Computer Science programme at Rivers State University, Port Harcourt, Nigeria, with Nigerian graduates in mind.
 
-- **Author:** Briggs Sophia Ibiyekaribo (DE.2022/7418)
-- **Supervisor:** Dr. Ebere E. Omeagbu
+- **Author:** Briggs Sophia Ibiyekaribo
 - **Repository:** https://github.com/klalitec-del/ai-mock-interview
 
 ---

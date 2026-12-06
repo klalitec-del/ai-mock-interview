@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+.env
+.env*.local
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# clerk configuration (can include secrets)
+/.clerk/
+.agents
+.claude
+AGENTS.md
+CLAUDE.md
+skills-lock.json
